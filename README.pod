@@ -44,4 +44,12 @@ http://github.com/thoughtpivot/after5/wiki
 
 After 5 v2.1 (c) 2011-2013 After 5 Detroit, Inc. 777 Woodward Ave. Detroit, MI. 48226
 
+=head1 LICENSE
+
+Licensed under the Apache License, Version 2.0. See the F<LICENSE> file for the
+full text.
+
+Third-party fonts, images, and logos included in this repository remain under
+their respective owners' terms.
+
 =cut
